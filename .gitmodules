@@ -1,0 +1,3 @@
+[submodule "Capstone/gradeops"]
+	path = Capstone/gradeops
+	url = https://github.com/niteshufo/Gradeops.git
